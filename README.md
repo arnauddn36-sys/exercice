@@ -1,0 +1,30 @@
+
+
+# EXERCICE
+
+seance d'exercice
+
+## Exercices 1
+
+Écrire une fonction nommée identity(x) qui retourne la valeur reçue. Exemple :
+identity([1,2,3]) -> [1,2,3]
+
+[solution ici](./indentity.js)
+
+
+## EXERCICE 2
+Écrire une fonction nommée double_number(n) qui retourne le double du nombre.
+Exemple : double_number(4) -> 8
+[solution ici](./double_number.js)
+
+## Exercice 3
+
+ Écrire une fonction nommée square(n) qui retourne le carré du nombre. Exemple :
+square(5) -> 25
+[solution ici](./square.js)
+
+## Exercice 4 
+
+ Écrire une fonction nommée add(a, b) qui retourne la somme des deux nombres.
+ Exemple : add(3,7) -> 10
+ [solution ici](./add.js)
